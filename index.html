@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f5">
+  <meta name="description" content="A tiny online surprise made for Keicy.">
+  <title>A Little Something for Keicy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>♡</span><span>✦</span><span>♡</span><span>✧</span><span>♡</span><span>✦</span></div>
+  <main class="page-shell">
+    <section class="welcome panel" id="welcome">
+      <div class="eyebrow">A tiny corner of the internet</div>
+      <div class="envelope-wrap" aria-hidden="true"><div class="envelope"><div class="envelope-flap"></div><div class="envelope-heart">♡</div></div></div>
+      <p class="tiny-label">made for one particular person</p>
+      <h1>Hey, <span>Keicy.</span></h1>
+      <p class="intro">I made you a little something. No big occasion, no hidden question, and definitely no need to overthink it.</p>
+      <button class="primary-btn" id="openBtn">Open your little surprise <span>↗</span></button>
+      <p class="microcopy">P.S. You are allowed to judge my website-making skills.</p>
+    </section>
+
+    <section class="experience hidden" id="experience">
+      <header class="topbar"><a class="wordmark" href="#top">little things <span>♡</span></a><span class="for-label">a page for Keicy</span></header>
+      <section class="hero panel" id="top">
+        <div class="eyebrow">not a grand gesture. just a little one.</div>
+        <h2>One year of<br><em>random conversations.</em></h2>
+        <p>It's kind of funny how people can meet through a screen and still become a familiar part of each other's days.</p>
+        <div class="hero-stamp">100%<br><small>made for you</small></div>
+      </section>
+
+      <nav class="section-nav" aria-label="Explore the page">
+        <button class="nav-btn active" data-target="play">✦ The little game</button>
+        <button class="nav-btn" data-target="notes">♡ Tiny notes</button>
+        <button class="nav-btn" data-target="letter">✉ A note for you</button>
+      </nav>
+
+      <section class="content-section panel active" id="play">
+        <div class="section-heading"><span class="section-number">01 / A VERY IMPORTANT SURVEY</span><h3>What kind of day are we having?</h3><p>Choose your current mood. The website is extremely qualified to respond.</p></div>
+        <div class="mood-grid" id="moodGrid">
+          <button class="mood-card" data-mood="sleepy"><span>😴</span><b>Sleepy potato</b><small>brain has left the chat</small></button>
+          <button class="mood-card" data-mood="chaos"><span>🌀</span><b>Professional chaos</b><small>no explanation needed</small></button>
+          <button class="mood-card" data-mood="happy"><span>☀️</span><b>Actually thriving</b><small>rare but iconic</small></button>
+          <button class="mood-card" data-mood="meh"><span>☁️</span><b>Just existing</b><small>and that's okay too</small></button>
+        </div>
+        <div class="response-box" id="moodResponse" aria-live="polite">Your official mood report will appear here. Choose wisely, Keicy.</div>
+        <div class="divider-doodle">✧　♡　✧</div>
+        <div class="section-heading compact"><span class="section-number">BONUS ROUND</span><h3>Tap for a completely unnecessary compliment</h3></div>
+        <div class="compliment-card"><p id="complimentText">I am keeping the compliment machine ready.</p><button class="secondary-btn" id="complimentBtn">Give me one ✨</button></div>
+      </section>
+
+      <section class="content-section panel" id="notes">
+        <div class="section-heading"><span class="section-number">02 / SMALL REMINDERS</span><h3>A few tiny notes</h3><p>Tap a card. They're short on purpose.</p></div>
+        <div class="note-grid">
+          <button class="note-card" data-note="Please remember to drink some water. This is your extremely official hydration reminder. 💧"><span>01</span><b>Hydration check</b><small>tap to open ↗</small></button>
+          <button class="note-card" data-note="You don't have to be productive every second. Rest is allowed. Being human is already a full-time job. ☁️"><span>02</span><b>Permission to rest</b><small>tap to open ↗</small></button>
+          <button class="note-card" data-note="I hope something unexpectedly nice happens to you today. Even if it's just really good food. 🍓"><span>03</span><b>A tiny wish</b><small>tap to open ↗</small></button>
+          <button class="note-card" data-note="If today is being difficult, I hope it gets gentler. One step at a time, okay? 🌷"><span>04</span><b>For a rough day</b><small>tap to open ↗</small></button>
+        </div>
+        <div class="note-reveal" id="noteReveal" aria-live="polite">Pick any note to reveal what's inside.</div>
+      </section>
+
+      <section class="content-section panel" id="letter">
+        <div class="section-heading"><span class="section-number">03 / A SHORT MESSAGE</span><h3>Before you go...</h3><p>Nothing dramatic. Just something I wanted you to know.</p></div>
+        <article class="letter-card">
+          <div class="letter-top"><span>to: Keicy</span><span>from: someone you know</span></div>
+          <div class="letter-body">
+            <p>Hey, Keicy,</p>
+            <p>It's a little unusual when you think about it. We haven't met in person, and we don't have the usual memories people talk about. Most of what we know comes from conversations, messages, and little moments through a screen.</p>
+            <p>But a year is still a year. And I think it's nice that, in our own way, we've stayed in each other's orbit.</p>
+            <p>I didn't make this to ask you anything or make things complicated. I just wanted to give you something unexpected, and hopefully make you smile for a bit.</p>
+            <p>So that's it. Take care of yourself, don't be too hard on yourself, and please don't let this website make you think you're allowed to become even more annoying. (You already have that privilege.)</p>
+            <p class="signoff">Anyway, thanks for being around. <span>♡</span></p>
+          </div>
+          <div class="letter-footer">end of transmission · have a lovely day</div>
+        </article>
+        <button class="primary-btn restart-btn" id="restartBtn">Explore it again ↺</button>
+      </section>
+      <footer>made with a little effort & a lot of tabs open <span>♡</span></footer>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
